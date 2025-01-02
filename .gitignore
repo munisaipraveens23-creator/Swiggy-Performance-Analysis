@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+*.pyo
+.env
+.DS_Store
+*.log
+.ipynb_checkpoints/
+*.tmp
+Thumbs.db
+*.swp
+.vscode/
