@@ -12,3 +12,10 @@ This project solves that gap through analysis, modeling, and dashboarding.
 ## Dataset
 - 45,584 order records
 - 34 columns covering rider, weather, financial, and customer data
+
+## Missing Value Analysis
+
+9 columns contain missing values, all under 7%.
+Columns: Delivery_person_Age, Delivery_person_Ratings, Time_Orderd,
+Weather_conditions, Road_traffic_density, multiple_deliveries,
+Festival, City, Order_Prep_Time_min
