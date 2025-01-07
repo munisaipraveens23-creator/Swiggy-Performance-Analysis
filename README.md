@@ -19,3 +19,7 @@ This project solves that gap through analysis, modeling, and dashboarding.
 Columns: Delivery_person_Age, Delivery_person_Ratings, Time_Orderd,
 Weather_conditions, Road_traffic_density, multiple_deliveries,
 Festival, City, Order_Prep_Time_min
+
+### Imputation Progress
+- Delivery_person_Age: filled with mean (30 yrs)
+- Delivery_person_Ratings: filled with mean (4.6)
