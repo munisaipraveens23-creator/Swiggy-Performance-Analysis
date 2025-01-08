@@ -23,3 +23,5 @@ Festival, City, Order_Prep_Time_min
 ### Imputation Progress
 - Delivery_person_Age: filled with mean (30 yrs)
 - Delivery_person_Ratings: filled with mean (4.6)
+- Weather_conditions: mode imputation (Fog)
+- Road_traffic_density: mode imputation (Low)
