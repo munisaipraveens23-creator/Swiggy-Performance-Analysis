@@ -25,3 +25,7 @@ Festival, City, Order_Prep_Time_min
 - Delivery_person_Ratings: filled with mean (4.6)
 - Weather_conditions: mode imputation (Fog)
 - Road_traffic_density: mode imputation (Low)
+- multiple_deliveries: mean imputation (1.0)
+- Festival: mode imputation (No)
+- City: mode imputation (Metropolitian)
+- Order_Prep_Time_min: mode imputation (10 min)
