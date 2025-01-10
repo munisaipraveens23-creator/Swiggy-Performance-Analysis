@@ -33,3 +33,5 @@ Festival, City, Order_Prep_Time_min
 ## Data Type Fixes
 - Order_Date converted to datetime format
 - Time_Orderd forward-filled for continuity
+- Time_Order_picked validated for consistency
+- Duplicate check: 0 exact duplicates found
