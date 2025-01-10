@@ -29,3 +29,7 @@ Festival, City, Order_Prep_Time_min
 - Festival: mode imputation (No)
 - City: mode imputation (Metropolitian)
 - Order_Prep_Time_min: mode imputation (10 min)
+
+## Data Type Fixes
+- Order_Date converted to datetime format
+- Time_Orderd forward-filled for continuity
