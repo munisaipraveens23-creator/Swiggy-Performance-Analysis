@@ -35,3 +35,8 @@ Festival, City, Order_Prep_Time_min
 - Time_Orderd forward-filled for continuity
 - Time_Order_picked validated for consistency
 - Duplicate check: 0 exact duplicates found
+
+## Outlier Treatment
+- Distance_km: GPS artifacts capped (> 500 km removed)
+- Order_Prep_Time_min: epoch-time values (~10^8) flagged as invalid
+- Delivery_Cost: validated against distance-based cost model
