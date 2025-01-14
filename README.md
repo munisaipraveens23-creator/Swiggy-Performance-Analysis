@@ -40,3 +40,11 @@ Festival, City, Order_Prep_Time_min
 - Distance_km: GPS artifacts capped (> 500 km removed)
 - Order_Prep_Time_min: epoch-time values (~10^8) flagged as invalid
 - Delivery_Cost: validated against distance-based cost model
+
+## Feature Engineering
+New derived columns added:
+- Profit_Margin_%: (Profit / Order_Price) x 100
+- Is_Loss_Order: binary flag where Profit < 0
+- Hour_of_Day: extracted from Time_Orderd
+- Delivery_Efficiency_Score: normalized Time_taken / Distance_km
+- Discount_Bracket: binned Discount_pct into 4 tiers
