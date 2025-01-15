@@ -48,3 +48,7 @@ New derived columns added:
 - Hour_of_Day: extracted from Time_Orderd
 - Delivery_Efficiency_Score: normalized Time_taken / Distance_km
 - Discount_Bracket: binned Discount_pct into 4 tiers
+
+## Cleaned Dataset
+Exported as swiggy_cleaned_data.csv
+Rows: 45,584 | Columns: 34 | No nulls remaining
