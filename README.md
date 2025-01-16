@@ -52,3 +52,10 @@ New derived columns added:
 ## Cleaned Dataset
 Exported as swiggy_cleaned_data.csv
 Rows: 45,584 | Columns: 34 | No nulls remaining
+
+## Dashboard Plan
+4-page Power BI report:
+1. Executive Overview - KPIs, revenue, demand trends
+2. Delivery Operations - traffic, weather, delay analysis
+3. Customer Analytics - segmentation, cuisine, payment
+4. Profitability & Finance - margin, discounts, loss orders
