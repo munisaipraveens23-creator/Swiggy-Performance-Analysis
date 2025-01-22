@@ -59,3 +59,10 @@ Rows: 45,584 | Columns: 34 | No nulls remaining
 2. Delivery Operations - traffic, weather, delay analysis
 3. Customer Analytics - segmentation, cuisine, payment
 4. Profitability & Finance - margin, discounts, loss orders
+
+## DAX Measures Used in Power BI
+- Total Orders = COUNT(OrderID)
+- Delivered % = DIVIDE([Delivered Orders], [Total Orders])
+- Avg Delivery Time = AVERAGE(Time_taken)
+- Profit Margin = DIVIDE(SUM(Profit), SUM(Order_Price))
+- Loss Order Rate = DIVIDE([Loss Orders], [Total Orders])
