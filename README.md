@@ -257,3 +257,4 @@ The end-to-end workflow — raw data → Python cleaning → Excel validation �
 
 <!-- tech stack verified -->
 <!-- structure validated -->
+<!-- final validation pass -->
